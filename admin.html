@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin Dashboard | Med Connect</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root { --admin-dark: #1e293b; --admin-blue: #3b82f6; }
+        body { background-color: #f1f5f9; font-family: 'Segoe UI', sans-serif; }
+        .admin-nav { background: var(--admin-dark); color: white; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        .stat-card { border: none; border-left: 5px solid var(--admin-blue); border-radius: 8px; transition: 0.3s; }
+        .stat-card:hover { transform: translateY(-5px); box-shadow: 0 5px 15px rgba(0,0,0,0.1); }
+        .table-container { background: white; border-radius: 12px; padding: 20px; box-shadow: 0 2px 12px rgba(0,0,0,0.05); }
+        .badge-specialty { background-color: #e0e7ff; color: #4338ca; font-weight: 600; padding: 5px 10px; border-radius: 20px; font-size: 0.8rem; }
+    </style>
+</head>
+<body>
+
+<nav class="admin-nav p-3 mb-4">
+    <div class="container-fluid d-flex justify-content-between align-items-center">
+        <span class="fw-bold fs-5"><i class="fas fa-user-shield me-2"></i>Med Connect Admin Portal</span>
+        <div class="dropdown">
+            <button class="btn btn-outline-light btn-sm dropdown-toggle" type="button">Admin Control</button>
+        </div>
+    </div>
+</nav>
+
+<div class="container">
+    <div class="row g-4 mb-5">
+        <div class="col-md-3">
+            <div class="card stat-card p-3 shadow-sm">
+                <small class="text-muted text-uppercase fw-bold">Total Doctors</small>
+                <h2 class="fw-bold mb-0">24</h2>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="card stat-card p-3 shadow-sm border-info">
+                <small class="text-muted text-uppercase fw-bold">Active Patients</small>
+                <h2 class="fw-bold mb-0">1,450</h2>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="card stat-card p-3 shadow-sm border-success">
+                <small class="text-muted text-uppercase fw-bold">Bookings Today</small>
+                <h2 class="fw-bold mb-0">42</h2>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="card stat-card p-3 shadow-sm border-warning">
+                <small class="text-muted text-uppercase fw-bold">System Alerts</small>
+                <h2 class="fw-bold mb-0 text-warning">02</h2>
+            </div>
+        </div>
+    </div>
+
+    <div class="table-container shadow-sm">
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <h5 class="fw-bold"><i class="fas fa-users-cog me-2"></i>Manage Healthcare Providers</h5>
+            <button class="btn btn-primary btn-sm"><i class="fas fa-plus me-1"></i> Add New Doctor</button>
+        </div>
+
+        <div class="table-responsive">
+            <table class="table table-hover align-middle border-top">
+                <thead class="table-light">
+                    <tr>
+                        <th>ID</th>
+                        <th>Doctor Name</th>
+                        <th>Speciality</th>
+                        <th>Email</th>
+                        <th>Location</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>#DR-001</strong></td>
+                        <td>
+                            <div class="d-flex align-items-center">
+                                <div class="bg-primary text-white rounded-circle p-2 me-2" style="width:32px; height:32px; display:flex; align-items:center; justify-content:center; font-size:0.8rem;">EH</div>
+                                <span>Dr. Ehsan ul Haq</span>
+                            </div>
+                        </td>
+                        <td><span class="badge-specialty">General Physician</span></td>
+                        <td>ehsan@vu.edu.pk</td>
+                        <td>Lahore</td>
+                        <td><span class="badge bg-success">Active</span></td>
+                        <td>
+                            <button class="btn btn-sm btn-outline-primary"><i class="fas fa-edit"></i></button>
+                            <button class="btn btn-sm btn-outline-danger"><i class="fas fa-trash"></i></button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><strong>#DR-002</strong></td>
+                        <td>
+                            <div class="d-flex align-items-center">
+                                <div class="bg-secondary text-white rounded-circle p-2 me-2" style="width:32px; height:32px; display:flex; align-items:center; justify-content:center; font-size:0.8rem;">AK</div>
+                                <span>Dr. Ali Khan</span>
+                            </div>
+                        </td>
+                        <td><span class="badge-specialty">Cardiologist</span></td>
+                        <td>ali.k@med.com</td>
+                        <td>Karachi</td>
+                        <td><span class="badge bg-success">Active</span></td>
+                        <td>
+                            <button class="btn btn-sm btn-outline-primary"><i class="fas fa-edit"></i></button>
+                            <button class="btn btn-sm btn-outline-danger"><i class="fas fa-trash"></i></button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
